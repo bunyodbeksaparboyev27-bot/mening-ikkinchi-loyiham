@@ -1,0 +1,19 @@
+body{
+    margin-top: 200px;
+    text-align: center;
+    background-color: rgb(12, 12, 227);
+}
+button{
+    color: red;
+    padding: 10 px 20px;
+    font-size: 40px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+input{
+    color:green ;
+    padding: 10px 20px;
+    font-size: 27px;
+    border-radius: 25px;
+    cursor: pointer;
+}
